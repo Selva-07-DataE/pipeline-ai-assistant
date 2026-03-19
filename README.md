@@ -69,6 +69,7 @@ POST /diagnose
 ```
 
 ### Response
+```
 {
   "root_cause": "Executor killed by YARN due to insufficient resources",
   "recommended_fixes": [
@@ -77,7 +78,7 @@ POST /diagnose
     "Optimize workload"
   ]
 }
-
+```
 
 ### How to run
 pip install -r requirements.txt
