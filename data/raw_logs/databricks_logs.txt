@@ -1,0 +1,4 @@
+2026-03-20 02:14:32 ERROR orders_etl job_4721 cluster_91 transformation SparkExecutor Executor memory exceeded during join
+2026-03-20 02:16:10 ERROR orders_etl job_4721 cluster_91 ingestion JDBC JDBC connection timeout while writing results
+2026-03-20 02:20:55 ERROR inventory_etl job_5521 cluster_14 transformation Delta Schema mismatch detected in Delta table
+2026-03-20 02:23:11 ERROR customer_etl job_2312 cluster_33 ingestion Kafka Kafka consumer offset error
